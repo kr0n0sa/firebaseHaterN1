@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1096846042860",
+    "firebase_url": "https://fir-app-d278e-default-rtdb.firebaseio.com",
+    "project_id": "fir-app-d278e",
+    "storage_bucket": "fir-app-d278e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096846042860:android:c71371b8b6e61e06cc27c9",
+        "android_client_info": {
+          "package_name": "com.example.firebasehatern1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDni3vK78epb6SCTLBYMEyF4Z_5KkSZy5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096846042860:android:d64d2376206ae673cc27c9",
+        "android_client_info": {
+          "package_name": "com.forKotlinAppUni.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDni3vK78epb6SCTLBYMEyF4Z_5KkSZy5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
